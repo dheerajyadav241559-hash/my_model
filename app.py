@@ -21,7 +21,7 @@ interface = gr.Interface(
     outputs=gr.Text(label="Predicted Rent"),
     title="Property Rent Predictor",
     description="""
-    <h3>Project by Parth - PIET (241504)</h3>
+    <h3>Project by Dheeraj - PIET (241559)</h3>
     <p>Enter the property size to get a rent estimate powered by Machine Learning.</p>
     """
 )
